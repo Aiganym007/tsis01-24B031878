@@ -1,8 +1,8 @@
 ---
 id: 1
-date:
-tool:
-model:
+date: 06.12.26
+tool: ChatGPT
+model: GPT6
 stage: planning
 ---
 ## Prompt summary
