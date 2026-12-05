@@ -1,1 +1,4 @@
 id,type,parent,text,priority,iteration
+FR-01,FR,,Visitor can switch between Kazakh Russian and English,high,1
+US-01,US,FR-01,"As a visitor I want to select my preferred language so that I can understand the website",high,1
+AC-01,AC,US-01,"Given the website is open, When KK is selected, Then all essential content and metadata are displayed in Kazakh",high,1
