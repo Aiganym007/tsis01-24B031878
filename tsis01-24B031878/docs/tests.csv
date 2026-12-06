@@ -13,7 +13,7 @@ T-11,AC-11,privacy,Read privacy statement,Clear data handling information,Privac
 T-12,AC-12,navigation,Click navigation links,Correct sections are reached,Navigation works correctly,PASS,2026-12-06,,
 T-13,AC-13,responsive,Set viewport to 375px,No horizontal overflow,No horizontal scrolling observed,PASS,2026-12-06,docs/evidence/mobile-overflow.png,
 T-14,AC-14,persistence,Select each language and reload,Selected language is restored,All three language preferences restored,PASS,2026-12-06,docs/evidence/language-persistence.png,
-T-15,AC-15,error-handling,Inspect storage failure handling,Correct functionality when storage is unavailable,Mobile menu label may revert to English according to static inspection,FAIL,2026-12-06,docs/evidence/testing-output.md,Maintain active language in a runtime variable
+T-15,AC-15,reliability,Disable LocalStorage read and write operations,Website remains functional,Language switching and mobile menu work correctly,PASS,2026-12-06,,Added activeLang runtime state
 T-16,AC-16,accessibility,Use Tab Shift+Tab Enter and Escape,Keyboard controls work,All four keyboard actions work correctly,PASS,2026-12-06,docs/evidence/keyboard-navigation.png,
 T-17,AC-17,links,Open published project link,Correct project repository,Project link works correctly,PASS,2026-12-06,,
 T-18,AC-18,language,Inspect HTML lang for each language,Correct kk ru or en value,Language attribute updates correctly,PASS,2026-12-06,docs/evidence/language-metadata.png,
@@ -29,7 +29,7 @@ T-27,,security,Inspect source for unnecessary data collection,No unnecessary per
 T-28,,build,Run JavaScript syntax checks and production build,Successful checks and build,Syntax exit code 0 and build completed in 66ms,PASS,2026-12-06,docs/evidence/testing-output.md,
 T-29,,deployment,Open public HTTPS website,Website loads securely,,,,,
 T-30,,deployment,Test hosted languages and mobile layout,All hosted functions work correctly,,,,,
-T-31,,accessibility,Inspect localized accessibility labels,All accessibility labels translated,Four accessibility labels remain English-only,FAIL,2026-12-06,docs/evidence/testing-output.md,Localize all accessibility labels
+T-31,,accessibility,Check accessibility labels in KK RU EN,All four labels are localized,All labels switch correctly,PASS,2026-12-06,,Added localized accessibility attributes
 T-32,,language,Compare translation dictionaries,Matching translation keys,82 keys per language and no missing keys,PASS,2026-12-06,docs/evidence/testing-output.md,
 T-33,,dependencies,Inspect project dependencies,No unnecessary runtime dependencies,Only Vite development dependency found,PASS,2026-12-06,docs/evidence/testing-output.md,
 T-34,,assets,Inspect production output,All required build assets present,Required scripts stylesheet favicon and profile image found,PASS,2026-12-06,docs/evidence/testing-output.md,

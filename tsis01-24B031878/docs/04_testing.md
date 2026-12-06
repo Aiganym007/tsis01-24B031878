@@ -390,3 +390,68 @@ Resource loading	No failed or missing required resources	No file loading errors 
 Requirements traceability, manual functional testing, independent visitor feedback, browser compatibility, resource loading, automated build checks, and targeted security inspection have been documented. The core portfolio functionality passed the reported manual checks.
 
 The project is ready to proceed to Task 7 for AI-assisted debugging, refactoring and agentic review. It is not yet a fully verified release: D-01, D-02 and D-03 remain open, and final HTTPS and hosted checks are deferred to Task 8. Any unrecorded test details must not be represented as independently verified results.
+### D-02 — Accessibility Localization Correction
+
+Status: Resolved
+
+Four accessibility labels were localized in Kazakh,
+Russian, and English.
+
+Files modified:
+- src/index.html
+- src/translations.js
+- src/app.js
+
+Manual regression testing confirmed that all four
+accessibility labels change correctly when switching
+between the three supported languages.
+
+Test: T-31
+Result: PASS
+Date: 2026-12-06
+## 21. Debugging and Regression Testing
+
+Date: 2026-12-06
+
+AI tool: ChatGPT (GPT-6.2)
+
+The confirmed accessibility and LocalStorage defects
+were corrected through AI-assisted debugging.
+
+| Defect | Correction | Result |
+|---|---|---|
+| D-02 | Localized four accessibility labels | PASS |
+| D-03 | Introduced independent runtime language state | PASS |
+
+Manual regression testing confirmed that accessibility
+labels change correctly in all three languages.
+
+Language switching and mobile menu functionality
+remain operational when LocalStorage read and write
+operations fail.
+
+Defensive validation was also added to translation
+attribute processing. Its malformed-input edge case
+was not separately tested.
+
+Both confirmed defects are resolved.
+## Changes made
+
+- Added four localized accessibility attributes
+  to index.html.
+- Added corresponding translation keys for
+  Kazakh, Russian, and English.
+- Introduced activeLang runtime state in app.js.
+- Removed mobile menu dependency on LocalStorage.
+- Added defensive translation attribute validation.
+
+## Verification status
+
+Manual regression testing was completed successfully.
+
+- Accessibility localization: PASS.
+- LocalStorage failure handling: PASS.
+- Mobile menu localization: PASS.
+- D-02 and D-03: Resolved.
+
+No new dependencies were introduced.
