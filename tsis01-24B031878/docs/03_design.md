@@ -1,18 +1,28 @@
-# Design
 
-## Sitemap and wireframes
+## Sitemap
 
-## UML diagrams
+![Website sitemap](diagrams/sitemap.png)
 
-## Architecture and page structure
+Editable source: [Sitemap](diagrams/sitemap.mmd)
 
-## Navigation
+## Wireframes
 
-## Language switching
+### Desktop wireframe
 
-## Storage
+![Desktop wireframe](diagrams/wireframe-desktop.png)
 
-## Design decisions and trade-offs
+### Mobile wireframe
 
-## Reused components
+![Mobile wireframe](diagrams/wireframe-mobile.png)
 
+## UML Sequence Diagram
+
+![Language switching sequence diagram](diagrams/sequence-language.png)
+
+Editable source: [Sequence diagram](diagrams/sequence-language.mmd)
+
+## UML Component Diagram
+
+![Component diagram](diagrams/component.png)
+
+Editable source: [Component diagram](diagrams/component.mmd)
