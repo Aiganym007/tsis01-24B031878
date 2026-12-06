@@ -1,0 +1,35 @@
+
+flowchart TD
+    V([Visitor])
+
+    subgraph Client["Client Side - Web Browser"]
+        H["«component»<br/>Website Interface<br/>index.html"]
+        C["«component»<br/>Presentation Layer<br/>styles.css"]
+        J["«component»<br/>Application Logic<br/>app.js"]
+        T["«component»<br/>Translation Dictionary<br/>translations.js"]
+        A["«component»<br/>Local Assets"]
+        L[("Browser LocalStorage")]
+
+        H -.->|Uses| C
+        H -.->|Loads| J
+        H -.->|Displays| A
+        J -.->|Reads translations| T
+        J -.->|Updates content| H
+        J -.->|Reads and writes preference| L
+    end
+
+    subgraph Server["InfinityFree Hosting"]
+        S["«component»<br/>Static Website Files"]
+    end
+
+    V -->|Interacts with| H
+    H -->|HTTPS request| S
+    S -->|Delivers website resources| H
+
+    classDef component fill:#e8f0f7,color:#263238,stroke:#78909c
+    classDef storage fill:#fff3e0,color:#263238,stroke:#d4a45e
+    classDef hosting fill:#e8f5e9,color:#263238,stroke:#81a784
+
+    class H,C,J,T,A component
+    class L storage
+    class S hosting

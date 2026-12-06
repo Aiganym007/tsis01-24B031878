@@ -1,0 +1,29 @@
+
+sequenceDiagram
+    autonumber
+
+    actor Visitor
+    participant UI as Website Interface
+    participant LM as Language Manager
+    participant TD as Translation Dictionary
+    participant LS as LocalStorage
+
+    Visitor->>UI: Select KK, RU or EN
+    UI->>LM: Request language change
+    LM->>TD: Retrieve selected translations
+    TD-->>LM: Return translated content
+
+    LM->>UI: Update visible content
+    LM->>UI: Update navigation and accessible labels
+    LM->>UI: Update page title and HTML lang
+
+    LM->>LS: Save language preference
+
+    alt Browser storage is available
+        LS-->>LM: Preference saved
+    else Browser storage is unavailable
+        LS-->>LM: Storage error
+        Note over LM: Continue without persistence
+    end
+
+    UI-->>Visitor: Display translated website
