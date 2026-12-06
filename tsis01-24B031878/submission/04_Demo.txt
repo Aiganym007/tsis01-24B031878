@@ -1,4 +1,12 @@
-URL: https://
+URL: https://aiganym-marat.ct.ws
+
 Commit: v1.0
-Test credentials: see submission form / not required
+
+Test credentials: not required
+
 Known limitations:
+- Previous school information is omitted.
+- Detailed accessibility contrast measurements remain unverified.
+- Full Git history secret auditing has not been independently verified.
+- Free hosting availability depends on the hosting provider.
+- No backend or authentication is implemented by design.

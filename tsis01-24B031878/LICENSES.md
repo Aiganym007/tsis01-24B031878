@@ -1,27 +1,57 @@
-# Licenses and asset attribution
+# Sources, Ownership and Licensing
 
-This document records the sources, ownership, licensing information, and permissions for materials used in the multilingual personal
-portfolio website.
+## 1. Project Information
 
-## Asset inventory
+Project: Multilingual Personal Portfolio Website
 
-| Item | Source | Owner | License / Permission |
+Author: Aiganym Marat
+
+Student ID: 24B031878
+
+The project was developed for Software Engineering TSIS #01 using AI-assisted development and student verification.
+
+## 2. Asset and Component Inventory
+
+| Item | Source | Owner or License | Usage |
 |---|---|---|---|
-| Personal biography | Student-provided content | Student | Original content |
-| Educational information | Student-provided content | Student | Original content |
-| Academic project descriptions | Student-provided content | Student | Original content |
-| Website styling | Project source | Student / AI-assisted development | Original project styling (planned) |
-| Decorative CSS shapes | Project source | Student / AI-assisted development | Original project assets (planned) |
+| Personal portfolio content | Student-provided information | Aiganym Marat | Academic and professional presentation |
+| Multilingual text | Student content with AI-assisted editing | Project-specific content | Kazakh, Russian and English interface |
+| HTML structure | Bolt.new and student revisions | AI-assisted project code | Website structure |
+| CSS styles | Bolt.new and student revisions | AI-assisted project code | Responsive visual design |
+| JavaScript | Bolt.new, ChatGPT and student revisions | AI-assisted project code | Language switching and interaction |
+| profile.jpeg | Student-supplied portrait | Publication rights require student confirmation | Personal introduction |
+| favicon.svg | Bolt-generated project asset | No external source identified | Website favicon |
+| Vite 5.4.21 | https://github.com/vitejs/vite | MIT License | Development and build tool |
+| Sitemap and UML diagrams | Project-specific design | Student-created design artifacts | Software engineering documentation |
+| Wireframes | Project-specific design | Student-created design artifacts | Desktop and mobile planning |
+| GitHub and LinkedIn links | Student-provided URLs | External services | Professional contact |
 
-## Third-party assets
-Any third-party photographs, icons, fonts, libraries, or other
-resources will be documented with their original sources and
-applicable licenses before publication.
+## 3. AI-Assisted Development
 
-## Permissions and ethical use
-- Only original or appropriately licensed materials will be used.
-- Personal photographs will be published only with appropriate permission.
-- Third-party materials will be attributed when required.
-- AI-generated content will be reviewed for accuracy and originality.
-- Copyrighted materials will not be used without appropriate authorization.
-- This document will be updated whenever new assets are added.
+Bolt.new and ChatGPT were used to support requirements engineering, implementation, testing, debugging, refactoring and code review.
+
+AI-assisted output was evaluated and adapted according to project requirements.
+
+## 4. Third-Party Dependencies
+
+Vite was used as a development tool in the original Bolt environment.
+
+Vite is distributed under the MIT License.
+
+The deployed static website does not require external runtime libraries.
+
+## 5. Privacy and Copyright
+
+No third-party photographs, certificates or private documents are intentionally published without permission.
+
+The student is responsible for confirming publication rights for the personal portrait.
+
+External professional links do not imply ownership of the linked platforms.
+
+## 6. License Declaration
+
+No blanket open-source license is asserted for the personal portfolio content.
+
+Third-party tools retain their respective licenses.
+
+All additional reused assets must be documented before publication.

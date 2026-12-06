@@ -1,10 +1,19 @@
-# Reflection (400-600 words)
+# Project Reflection
 
-## From first prompt to launch
+The development of my multilingual personal portfolio website helped me understand how software engineering principles can be applied to a complete project, from initial requirements to public deployment. The main objective was to create a responsive, accessible and secure academic portfolio supporting Kazakh, Russian and English.
 
-## What I verified
+At the beginning of the project, I defined functional and non-functional requirements, user stories and acceptance criteria. This process helped me establish a clear project scope before generating implementation code. I also considered privacy risks and decided to publish only appropriate academic information, technical skills, projects and professional links. Authentication, databases and personal information collection were excluded because they were unnecessary for the project.
 
-## Remaining limitations
+During the design stage, I prepared a sitemap, desktop and mobile wireframes, a sequence diagram and a component diagram. These artifacts helped me understand the relationship between the user interface, translation dictionary, language management logic and browser storage. I selected a static architecture using HTML, CSS and JavaScript because it was suitable for the requirements and easy to deploy.
 
-## Next improvement
+AI tools played an important role throughout development. I used Bolt.new to generate the initial website and ChatGPT to support requirements engineering, debugging, refactoring and final code review. However, I learned that AI-generated output should not be accepted without human verification. The initial implementation contained accessibility labels that remained in English and a mobile menu that depended on LocalStorage to determine the selected language.
 
+To address these issues, I introduced localized accessibility attributes and an independent runtime language variable. These corrections improved multilingual accessibility and allowed the website to remain functional when browser storage was unavailable. I also refactored duplicated mobile menu logic into a reusable helper function, improving maintainability without introducing new dependencies.
+
+Testing was an essential part of the project. I verified language switching, language persistence, responsive layouts, keyboard navigation, professional links, image loading and storage failure handling. I also collected feedback from other users. The production build completed successfully using Vite 5.4.21 in 682 milliseconds. The testing process demonstrated that successful code generation and successful compilation alone do not guarantee complete software quality.
+
+The final website was deployed using InfinityFree. During deployment, I encountered an upload restriction because files had to be placed inside the htdocs directory. I resolved this issue by uploading the correct static files to the appropriate directory. I also encountered a DNS propagation warning, but the public HTTPS website became accessible. All twelve hosted testing scenarios were completed successfully according to my manual verification.
+
+Some limitations remain. The reviewed education section does not include previous high school information, and detailed accessibility contrast measurements require further verification. Future improvements could include image optimization, automated browser regression tests and more comprehensive accessibility evaluation.
+
+Overall, this project improved my understanding of requirements engineering, responsible AI usage, software testing, version control and deployment. I learned that AI can accelerate development, but the developer remains responsible for evaluating recommendations, protecting user privacy, verifying functionality and ensuring that the final product satisfies its requirements.

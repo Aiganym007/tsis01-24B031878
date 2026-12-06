@@ -1,2 +1,17 @@
-Repository: https://github.com/
-Vibe platform project: https://
+Project: Multilingual Personal Portfolio Website
+Student: Aiganym Marat
+Student ID: 24B031878
+
+GitHub Repository:
+https://github.com/Aiganym007/tsis01-24B031878
+
+Vibe Coding Platform: Bolt.new
+
+Bolt Project URL:
+https://multilingual-portfol-0y1m.bolt.host
+
+Source Directory: src/
+Documentation Directory: docs/
+AI Evidence Directory: ai/
+
+Release Tag: v1.0

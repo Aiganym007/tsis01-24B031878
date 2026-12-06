@@ -1,4 +1,47 @@
 id,type,parent,text,priority,iteration
-FR-01,FR,,Visitor can switch between Kazakh Russian and English,high,1
-US-01,US,FR-01,"As a visitor I want to select my preferred language so that I can understand the website",high,1
-AC-01,AC,US-01,"Given the website is open, When KK is selected, Then all essential content and metadata are displayed in Kazakh",high,1
+FR-01,FR,,"Switch between Kazakh, Russian and English on the main page",high,1
+FR-02,FR,,Present a truthful personal introduction,high,1
+FR-03,FR,,Present university and previous school education,high,1
+FR-04,FR,,Present subjects and learning outcomes,high,1
+FR-05,FR,,"Present hobbies, achievements and activities",medium,1
+FR-06,FR,,Present projects and technical skills,medium,1
+FR-07,FR,,Present future plans,medium,1
+FR-08,FR,,Provide professional contact links and privacy information,medium,1
+FR-09,FR,,Navigate between content sections,medium,2
+FR-10,FR,,Remember selected language across reloads,medium,2
+NFR-01,NFR,,Responsive at 375 px without horizontal overflow,high,2
+NFR-02,NFR,,Clear and consistent navigation and readable layout,high,2
+NFR-03,NFR,,"Keyboard operation, focus, alternative text and accessible contrast",high,2
+NFR-04,NFR,,Minimize personal data and avoid unnecessary collection,high,2
+NFR-05,NFR,,Use HTTPS and avoid exposed secrets,medium,2
+NFR-06,NFR,,Keep assets lightweight and avoid unnecessary dependencies,medium,2
+NFR-07,NFR,,"Separate content, styling and behavior for maintainability",medium,2
+NFR-08,NFR,,Continue functioning when browser storage fails,medium,2
+US-01,US,FR-01,As a visitor I want to read the portfolio in my preferred language,high,1
+US-02,US,FR-02,As a visitor I want to understand the student background,high,1
+US-03,US,FR-03,As a visitor I want to review the student education,high,1
+US-04,US,FR-04,As a visitor I want to understand subjects and learning outcomes,high,1
+US-05,US,FR-05,As a visitor I want to learn about interests and achievements,medium,1
+US-06,US,FR-06,As a visitor I want to review projects and skills,medium,1
+US-07,US,FR-07,As a visitor I want to understand future career goals,medium,1
+US-08,US,FR-08,As a visitor I want to contact the student professionally and understand privacy,medium,1
+US-09,US,FR-09,As a visitor I want to navigate easily on desktop and mobile,medium,2
+US-10,US,FR-10,As a visitor I want to keep my language preference,medium,2
+AC-01,AC,US-01,"Given the home page, When KK is selected, Then essential content is in Kazakh",high,1
+AC-02,AC,US-01,"Given the home page, When RU is selected, Then essential content is in Russian",high,1
+AC-03,AC,US-01,"Given the home page, When EN is selected, Then essential content is in English",high,1
+AC-04,AC,US-02,"Given the introduction, When viewed, Then truthful student information is displayed",high,1
+AC-05,AC,US-03,"Given education, When viewed, Then university, major and previous school are shown",high,1
+AC-06,AC,US-04,"Given subjects, When viewed, Then accurate subjects and outcomes are shown",high,1
+AC-07,AC,US-05,"Given activities, When viewed, Then verified interests and activities are shown",high,1
+AC-08,AC,US-06,"Given projects, When viewed, Then real projects and skills are shown",high,1
+AC-09,AC,US-07,"Given plans, When viewed, Then future goals are shown",high,1
+AC-10,AC,US-08,"Given contact, When a professional link is selected, Then the correct destination opens",high,1
+AC-11,AC,US-08,"Given privacy, When viewed, Then data handling is explained",high,1
+AC-12,AC,US-09,"Given navigation, When a section is selected, Then the correct section is reached",high,2
+AC-13,AC,US-09,"Given a 375 px viewport, When viewed, Then no horizontal overflow occurs",high,2
+AC-14,AC,US-10,"Given a selected language, When reloaded, Then the preference is restored",high,2
+AC-15,AC,US-10,"Given storage failure, When language is switched, Then the interface and menu remain functional",high,2
+AC-16,AC,US-09,"Given keyboard navigation, When Tab and Enter are used, Then controls remain operable",high,2
+AC-17,AC,US-06,"Given a published project link, When selected, Then the correct repository opens",high,2
+AC-18,AC,US-01,"Given a language switch, When applied, Then HTML lang matches kk, ru or en",high,2

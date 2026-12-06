@@ -1,17 +1,19 @@
 {
-  "student_id": "",
-  "full_name": "",
+  "student_id": "24B031878",
+  "full_name": "Aiganym Marat",
   "group": "",
-  "site_url": "https://",
-  "repo_url": "https://github.com/",
+  "site_url": "https://aiganym-marat.ct.ws",
+  "repo_url": "https://github.com/Aiganym007/tsis01-24B031878",
   "release_tag": "v1.0",
-  "vibe_platform": "",
+  "vibe_platform": "Bolt.new",
   "vibe_project_url": "",
-  "languages": [
-    "kk",
-    "ru",
-    "en"
-  ],
+  "languages": ["kk", "ru", "en"],
   "has_auth": false,
-  "known_limitations": []
+  "known_limitations": [
+    "Previous school information is omitted (AC-05).",
+    "Detailed accessibility contrast measurements remain unverified.",
+    "Full Git history secret auditing has not been independently verified.",
+    "Free hosting availability depends on the provider.",
+    "No backend or authentication by design."
+  ]
 }
